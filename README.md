@@ -205,7 +205,6 @@ Backend:
 router.get("/export", protect, exportAttendanceReport);
 
 
-
-Gollapinni Pranavi
+Ramyasree Aluru
 Srinivasa Ramanujan Institute of Technology(Autonomous),Ananatpur,Andhra Pradesh
-7780170284
+9030451684
